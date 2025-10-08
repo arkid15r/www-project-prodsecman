@@ -1,0 +1,19 @@
+audience:
+  - breaker
+  - builder
+leaders:
+  - name: Mike Horton
+    email: mike.horton@owasp.org
+level: 2
+name: OWASP ProdSecMan
+pitch: A very brief, one-line description of your project
+repositories:
+  - name: www-project-prodsecman
+    url: https://github.com/OWASP/www-project-prodsecman
+    description: OWASP Foundation web repository
+tags:
+  - example-tag
+  - custom-tag-1
+  - custom-tag-2
+type: documentation
+website: https://owasp.org/www-project-prodsecman
